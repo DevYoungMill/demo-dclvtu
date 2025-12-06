@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DCLVTU API Information</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13daec",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#102022",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 backdrop-blur-sm">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full text-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-slate-100 pr-10">API Information</h1>
+</header>
+<main class="flex-1 px-4 pb-28">
+<!-- Hero Card -->
+<div class="mt-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start bg-white dark:bg-slate-900/50 shadow-sm overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-[2/1] bg-cover" data-alt="Abstract teal and blue gradient waves" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAyf9Xh2QzqXRBg9w0-ZAMRQHYpuusSv3ReoaMIgys1eIjUL6onBAOO7rzOqCTyBsZlNTb-t2CFqYD8CIMpcqUrWWpcMdX_M9yuOAnvmkjie973_BNXPH2y6ny6Gp4hNvWzW7WNcGmd3ZiFrNQl895frmxK_1zDZW7ORDhCu3VO-D14Gj-PVCchd-wNivXkocqNBjYBrZS5sAx7cEFmhXf1Bencqt4vlRLyzo4VLVk9uWMUz0x7Quej1lNnRxe8j7xambxC06ucgmQb');"></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 p-4 @xl:px-4">
+<p class="text-lg font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-slate-100">Powerful, Reliable, Simple.</p>
+<p class="text-base font-normal leading-normal text-slate-600 dark:text-slate-400">
+                            Integrate DCLVTU's VTU and digital services into your application with our powerful and easy-to-use API.
+                        </p>
+</div>
+</div>
+</div>
+<!-- Accordions Section -->
+<div class="mt-6 flex flex-col gap-3">
+<details class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 px-4 py-2 group" open="">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-2">
+<p class="text-base font-medium leading-normal text-slate-800 dark:text-slate-200">Onboarding Steps</p>
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 group-open:rotate-180 transition-transform duration-300">expand_more</span>
+</summary>
+<div class="text-sm font-normal leading-relaxed text-slate-600 dark:text-slate-400 pb-2">
+<ol class="list-decimal space-y-2 pl-5">
+<li>Request Access using the button below.</li>
+<li>Receive your unique API Keys via email.</li>
+<li>Whitelist your server's IP Address.</li>
+<li>Make your first API call to our sandbox environment.</li>
+</ol>
+<p class="mt-3">For more details, view our full <a class="text-primary/90 hover:text-primary font-medium" href="#">API documentation</a>.</p>
+</div>
+</details>
+<details class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 px-4 py-2 group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-2">
+<p class="text-base font-medium leading-normal text-slate-800 dark:text-slate-200">API Pricing</p>
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 group-open:rotate-180 transition-transform duration-300">expand_more</span>
+</summary>
+<div class="text-sm font-normal leading-normal text-slate-600 dark:text-slate-400 pb-2">
+<p class="mb-3">Our pricing is competitive and designed to scale with your business. All successful API calls are charged a flat fee.</p>
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left">
+<thead class="border-b border-slate-200 dark:border-slate-700">
+<tr>
+<th class="py-2 pr-4 font-medium text-slate-800 dark:text-slate-200">Service</th>
+<th class="py-2 px-4 font-medium text-slate-800 dark:text-slate-200">Cost per call</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<td class="py-2 pr-4">Airtime Top-up</td>
+<td class="py-2 px-4">$0.01</td>
+</tr>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<td class="py-2 pr-4">Data Purchase</td>
+<td class="py-2 px-4">$0.02</td>
+</tr>
+<tr>
+<td class="py-2 pr-4">Bill Payment</td>
+<td class="py-2 px-4">$0.03</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</details>
+<details class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 px-4 py-2 group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-2">
+<p class="text-base font-medium leading-normal text-slate-800 dark:text-slate-200">Usage Limits</p>
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 group-open:rotate-180 transition-transform duration-300">expand_more</span>
+</summary>
+<div class="text-sm font-normal leading-relaxed text-slate-600 dark:text-slate-400 pb-2">
+<p>To ensure service stability for all users, our API has the following rate limits:</p>
+<ul class="list-disc space-y-2 pl-5 mt-2">
+<li><strong>Standard Tier:</strong> 60 requests per minute.</li>
+<li><strong>Enterprise Tier:</strong> 300 requests per minute.</li>
+<li>Daily transaction cap: $10,000 USD equivalent.</li>
+</ul>
+<p class="mt-3">Please contact support for custom limits.</p>
+</div>
+</details>
+<details class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 px-4 py-2 group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-2">
+<p class="text-base font-medium leading-normal text-slate-800 dark:text-slate-200">IP Whitelisting</p>
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 group-open:rotate-180 transition-transform duration-300">expand_more</span>
+</summary>
+<div class="text-sm font-normal leading-relaxed text-slate-600 dark:text-slate-400 pb-2">
+<p>For security, API access is restricted to whitelisted IP addresses. You must provide the static IP address of your server(s) that will be making API calls. You can manage your whitelisted IPs from your developer dashboard after your access request is approved.</p>
+</div>
+</details>
+</div>
+</main>
+<!-- Floating Action Button -->
+<footer class="fixed bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background-light dark:from-background-dark to-transparent">
+<div class="flex justify-center">
+<button class="flex w-full max-w-md cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-6 bg-primary text-slate-900 text-base font-bold leading-normal tracking-[0.015em] gap-3 shadow-lg shadow-primary/30 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">key</span>
+<span class="truncate">Request API Access</span>
+</button>
+</div>
+</footer>
+</div>
+</body></html>

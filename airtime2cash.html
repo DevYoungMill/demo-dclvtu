@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DCLVTU Airtime to Cash</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13b6ec",
+            "background-light": "#f6f8f8",
+            "background-dark": "#101d22",
+            "dclvtu-primary": "#0052FF",
+            "dclvtu-accent": "#15B8A6",
+            "dclvtu-bg": "#F7F9FC",
+            "dclvtu-card": "#FFFFFF",
+            "dclvtu-text-primary": "#1A202C",
+            "dclvtu-text-secondary": "#6B7280",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    select.custom-select {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-dclvtu-bg dark:bg-background-dark text-dclvtu-text-primary dark:text-gray-200">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="sticky top-0 z-10 flex items-center bg-dclvtu-bg/80 dark:bg-background-dark/80 p-4 pb-3 backdrop-blur-sm justify-between">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full bg-dclvtu-card dark:bg-background-dark/50 shadow-sm">
+<span class="material-symbols-outlined text-dclvtu-text-primary dark:text-gray-300">arrow_back</span>
+</div>
+<h1 class="text-lg font-bold flex-1 text-center pr-10">Airtime to Cash</h1>
+</header>
+<main class="flex-grow px-4 pb-28">
+<div class="mt-8 space-y-6">
+<div>
+<label class="flex flex-col w-full">
+<p class="text-dclvtu-text-primary dark:text-gray-300 text-base font-medium pb-2">Select Network</p>
+<div class="relative">
+<select class="custom-select form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-dclvtu-text-primary dark:text-white bg-dclvtu-card dark:bg-gray-800/50 h-14 p-4 text-base font-normal border border-gray-200 dark:border-gray-700 focus:border-dclvtu-primary focus:ring-2 focus:ring-dclvtu-primary/20 shadow-sm pr-10">
+<option disabled="" selected="" value="">Choose your mobile network</option>
+<option value="mtn">MTN</option>
+<option value="airtel">Airtel</option>
+<option value="glo">Glo</option>
+<option value="9mobile">9mobile</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-dclvtu-text-secondary dark:text-gray-400">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</label>
+</div>
+<div>
+<label class="flex flex-col w-full">
+<p class="text-dclvtu-text-primary dark:text-gray-300 text-base font-medium pb-2">Airtime Amount to Convert</p>
+<div class="relative">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4 text-dclvtu-text-primary dark:text-gray-300">
+<span class="text-base font-medium">₦</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-dclvtu-text-primary dark:text-white bg-dclvtu-card dark:bg-gray-800/50 h-14 placeholder:text-dclvtu-text-secondary/70 pl-8 pr-4 py-4 text-base font-normal border border-gray-200 dark:border-gray-700 focus:border-dclvtu-primary focus:ring-2 focus:ring-dclvtu-primary/20 shadow-sm" placeholder="e.g., 5000" type="number" value=""/>
+</div>
+</label>
+</div>
+<div>
+<label class="flex flex-col w-full">
+<p class="text-dclvtu-text-primary dark:text-gray-300 text-base font-medium pb-2">Payout Phone Number</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-dclvtu-text-primary dark:text-white bg-dclvtu-card dark:bg-gray-800/50 h-14 placeholder:text-dclvtu-text-secondary/70 p-4 text-base font-normal border border-gray-200 dark:border-gray-700 focus:border-dclvtu-primary focus:ring-2 focus:ring-dclvtu-primary/20 shadow-sm" placeholder="Enter phone number for cash transfer" type="tel"/>
+</label>
+</div>
+<div class="rounded-xl bg-gradient-to-br from-dclvtu-primary/10 to-dclvtu-accent/10 dark:from-dclvtu-primary/20 dark:to-dclvtu-accent/20 p-4 space-y-3">
+<div class="flex justify-between items-center">
+<p class="text-sm text-dclvtu-text-secondary dark:text-gray-400">Conversion Rate</p>
+<p class="text-base font-medium text-dclvtu-text-primary dark:text-white">85%</p>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm text-dclvtu-text-secondary dark:text-gray-400">You Will Receive</p>
+<p class="text-xl font-bold text-dclvtu-accent dark:text-dclvtu-accent">₦0.00</p>
+</div>
+</div>
+</div>
+<p class="text-center text-xs text-dclvtu-text-secondary dark:text-gray-500 mt-8">Funds will be sent to the provided phone number. Ensure the number is correct before proceeding.</p>
+</main>
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-dclvtu-bg/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-gray-200 dark:border-gray-800">
+<button class="h-14 w-full rounded-xl bg-gradient-to-r from-dclvtu-primary to-dclvtu-accent text-white font-bold text-base shadow-lg shadow-dclvtu-primary/30">Convert to Cash</button>
+</div>
+</div>
+
+</body></html>

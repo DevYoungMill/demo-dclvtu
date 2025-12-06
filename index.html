@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>DCLVTU Fintech Landing Page</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,0"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: '#13b6ec',
+              'background-light': '#f6f8f8',
+              'background-dark': '#101d22',
+              'text-light': '#101d22',
+              'text-dark': '#f6f8f8',
+              'card-light': '#ffffff',
+              'card-dark': '#1a2c33',
+              'border-light': '#e5eaed',
+              'border-dark': '#2a444e',
+            },
+            fontFamily: {
+              display: ['Inter', 'sans-serif'],
+            },
+            borderRadius: {
+              DEFAULT: '0.5rem',
+              lg: '1rem',
+              xl: '1.5rem',
+              full: '9999px',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark"
+  >
+    <div
+      class="relative flex w-full flex-col group/design-root overflow-x-hidden"
+    >
+      <!-- TopAppBar -->
+      <header
+        class="sticky top-0 z-50 flex items-center justify-between bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm border-b border-border-light dark:border-border-dark"
+      >
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-3xl"
+            >currency_bitcoin</span
+          >
+          <h2
+            class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]"
+          >
+            DCLVTU
+          </h2>
+        </div>
+        <div class="flex items-center justify-end">
+          <a
+            class="text-primary text-base font-bold leading-normal tracking-[0.015em]"
+            href="login.html"
+            >Login</a
+          >
+        </div>
+      </header>
+      <!-- HeroSection -->
+      <main class="flex flex-col">
+        <div class="@container">
+          <div class="p-4">
+            <div
+              class="flex min-h-[480px] flex-col items-center justify-center gap-6 rounded-xl bg-cover bg-center bg-no-repeat p-4 @[480px]:gap-8"
+              data-alt="Abstract blue and teal gradient background"
+              style="
+                background-image: linear-gradient(
+                    rgba(16, 29, 34, 0.4) 0%,
+                    rgba(16, 29, 34, 0.7) 100%
+                  ),
+                  url('https://lh3.googleusercontent.com/aida-public/AB6AXuASo7u6wgQqoPYtQ11--n-Hbivc-hidOmFxyarPYggelWZWWtjCxLztn8YBrlxdnXRSGg6x0MUM0pmgZsmL9CUg9g_Q9beFBMBjSyXec2SyltPgorsMhFZZ4qyxKX9uEQHeFn2nX5ubkMTOk0s4RD3GJORFcfkhujXLtf2UB9CeeCdHBbSCMqjZnbarCBSp9xcGPQwXvj_RvqC2vcQHr4o3ep1VnLzw5t1Nm5eQ2AHeo6zm1hNGjTEs72nFrFmTGBhCNAY275foj3Cl');
+              "
+            >
+              <div class="flex flex-col gap-2 text-center">
+                <h1
+                  class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl"
+                >
+                  Seamless Digital Services, All in One Place
+                </h1>
+                <h2
+                  class="text-slate-200 text-sm font-normal leading-normal @[480px]:text-base"
+                >
+                  Join DCLVTU for instant airtime, data, bill payments, and
+                  more. Fast, secure, and reliable.
+                </h2>
+              </div>
+              <div
+                class="flex flex-col sm:flex-row w-full max-w-sm gap-3 justify-center"
+              >
+                <button
+                  class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] w-full"
+                >
+                  <a href="signup.html"
+                    ><span class="truncate">Get Started</span></a
+                  >
+                </button>
+                <button
+                  class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-white/20 text-white text-base font-bold leading-normal tracking-[0.015em] w-full backdrop-blur-sm"
+                >
+                  <a href="login.html"><span class="truncate">Login</span></a>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Services Section -->
+        <section class="flex flex-col px-4 pt-5 pb-3">
+          <h2
+            class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] mb-4"
+          >
+            Our Services
+          </h2>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <div
+              class="flex flex-col gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4"
+            >
+              <span class="material-symbols-outlined text-primary text-2xl"
+                >phone_iphone</span
+              >
+              <div class="flex flex-col gap-1">
+                <h3
+                  class="text-text-light dark:text-text-dark text-base font-bold leading-tight"
+                >
+                  Airtime
+                </h3>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+                >
+                  Top-up Instantly
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4"
+            >
+              <span class="material-symbols-outlined text-primary text-2xl"
+                >wifi</span
+              >
+              <div class="flex flex-col gap-1">
+                <h3
+                  class="text-text-light dark:text-text-dark text-base font-bold leading-tight"
+                >
+                  Data
+                </h3>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+                >
+                  Stay Connected
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4"
+            >
+              <span class="material-symbols-outlined text-primary text-2xl"
+                >tv</span
+              >
+              <div class="flex flex-col gap-1">
+                <h3
+                  class="text-text-light dark:text-text-dark text-base font-bold leading-tight"
+                >
+                  Cable TV
+                </h3>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+                >
+                  Renew Subscription
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4"
+            >
+              <span class="material-symbols-outlined text-primary text-2xl"
+                >bolt</span
+              >
+              <div class="flex flex-col gap-1">
+                <h3
+                  class="text-text-light dark:text-text-dark text-base font-bold leading-tight"
+                >
+                  Electricity
+                </h3>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+                >
+                  Pay Your Bills
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4"
+            >
+              <span class="material-symbols-outlined text-primary text-2xl"
+                >sports_soccer</span
+              >
+              <div class="flex flex-col gap-1">
+                <h3
+                  class="text-text-light dark:text-text-dark text-base font-bold leading-tight"
+                >
+                  Betting
+                </h3>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+                >
+                  Fund Your Wallet
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4"
+            >
+              <span class="material-symbols-outlined text-primary text-2xl"
+                >fingerprint</span
+              >
+              <div class="flex flex-col gap-1">
+                <h3
+                  class="text-text-light dark:text-text-dark text-base font-bold leading-tight"
+                >
+                  Identity
+                </h3>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+                >
+                  NIN/BVN/CAC
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- FeatureSection / API -->
+        <section class="flex flex-col gap-10 px-4 py-10 @container">
+          <div class="flex flex-col gap-6">
+            <div class="flex flex-col gap-4">
+              <h2
+                class="text-text-light dark:text-text-dark tracking-light text-[32px] font-bold leading-tight"
+              >
+                Powerful API for Developers
+              </h2>
+              <p
+                class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal"
+              >
+                Integrate our robust services into your own application with our
+                well-documented and easy-to-use API.
+              </p>
+            </div>
+            <button
+              class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] w-fit"
+            >
+              <span class="truncate">View Documentation</span>
+            </button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div
+              class="flex flex-col flex-1 gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4"
+            >
+              <span class="material-symbols-outlined text-primary text-2xl"
+                >cloud_done</span
+              >
+              <div class="flex flex-col gap-1">
+                <h3
+                  class="text-text-light dark:text-text-dark text-base font-bold leading-tight"
+                >
+                  Reliable
+                </h3>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+                >
+                  99.9% uptime for all services.
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-col flex-1 gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4"
+            >
+              <span class="material-symbols-outlined text-primary text-2xl"
+                >verified_user</span
+              >
+              <div class="flex flex-col gap-1">
+                <h3
+                  class="text-text-light dark:text-text-dark text-base font-bold leading-tight"
+                >
+                  Secure
+                </h3>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+                >
+                  Bank-grade security standards.
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-col flex-1 gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4"
+            >
+              <span class="material-symbols-outlined text-primary text-2xl"
+                >trending_up</span
+              >
+              <div class="flex flex-col gap-1">
+                <h3
+                  class="text-text-light dark:text-text-dark text-base font-bold leading-tight"
+                >
+                  Scalable
+                </h3>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+                >
+                  Built to handle high volume.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Referral Section -->
+        <section class="px-4 py-10">
+          <div
+            class="flex flex-col items-center gap-6 rounded-xl bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark p-6 text-center"
+          >
+            <span class="material-symbols-outlined text-primary text-4xl"
+              >groups</span
+            >
+            <div class="flex flex-col gap-2">
+              <h2
+                class="text-2xl font-bold text-text-light dark:text-text-dark"
+              >
+                Refer &amp; Earn
+              </h2>
+              <p class="text-slate-600 dark:text-slate-400">
+                Share DCLVTU with your friends and earn a commission on their
+                every transaction. It's a win-win!
+              </p>
+            </div>
+            <button
+              class="w-full max-w-xs rounded-lg bg-primary/20 dark:bg-primary/30 px-5 py-3 text-base font-bold text-primary"
+            >
+              Learn More
+            </button>
+          </div>
+        </section>
+        <!-- App Preview -->
+        <section class="px-4 py-10 text-center">
+          <h2 class="text-3xl font-bold text-text-light dark:text-text-dark">
+            Get Our App
+          </h2>
+          <p class="mt-2 mb-8 text-slate-600 dark:text-slate-400">
+            Manage everything on the go.
+          </p>
+          <img
+            alt="Mobile app interface screenshot on an iPhone mockup."
+            class="mx-auto max-w-xs"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu0yQaQj4pri9eaMc3ammFygmWVw34h0npkPZavCoGjAfWOlBbLZXLO8znp0GC1-E3-8L1ISCyEMz6HbiKBP2Ks6BszWzkpJqF3tiloqxvBS2nno9n8JeAB7-Ih6AS8EToipZ3vrDWmcQZwC6zKdxR_Y5Pn82Lox9faOQpw-iyiAvFymF7viq5AU9APKEBOi1caN7f-puHGvXTvRpDMXAeN9N4ayOHMdMsHi9iL9kltSePsNqI-6aYsWrropN-w66eU6buBhqtlTsr"
+          />
+          <div class="mt-8 flex justify-center gap-4">
+            <img
+              alt="Download on the App Store"
+              class="h-12"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7JG0yayNVl1ETHk1EEuA-nzD0Cs3RMXpfKNvZLGtqJi3lAlNQtqrDUgdQX5MLRfUq0Yjq3BJm1cKIcXri6w7RBqUC2WTcPWRwP3FM1jGqWYn0qNdCdAkS2zl227dnUcOycrlo6Gq3O2AAHolGPboZXW_9zWknj2kZ9-6Ib8CPwDhu6JmS-C8laPrOItY_BfimMfpwumrzxuqJU6-Vpu1ra2RAKYY7LCCLTpEvCUO3NFpaRpRel0JvnmtuEDSDDaFIowlbbNjAQ5cp"
+            />
+          </div>
+        </section>
+        <!-- Testimonials -->
+        <section class="px-4 py-10">
+          <h2
+            class="text-center text-3xl font-bold text-text-light dark:text-text-dark mb-8"
+          >
+            Loved by Users
+          </h2>
+          <div class="grid grid-cols-1 gap-4">
+            <div
+              class="rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6"
+            >
+              <p class="text-slate-600 dark:text-slate-400 mb-4">
+                "DCLVTU has been a game-changer for my business. The API is
+                seamless, and their service is incredibly reliable."
+              </p>
+              <div class="flex items-center gap-3">
+                <img
+                  alt="Profile picture of John Adebayo"
+                  class="w-10 h-10 rounded-full"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUf_lDj9Zs0U8srfRfkedg2S1F5qbMeEjgSAMQG6egELN1uuSwHWJatgzZCkw3yuC3_k-l-9axxHPqH37Q5hRjg23d86H6tX1ktGKaXvitcVuWYL-M7qdROakx2uB_97z67pqMbN3j_Ks9ZZCIobi3juAJMuQQz6LSJl93FxAMLpKPjlpkfOQ5HmqqkTBh3tsws7PKAjYbhM22L9Sh_KOYD3Op-6gpg84UnzPkmVSedojS1_cxFPzCEbqr3NAG4dPF9i5XiQEBZ_vA"
+                />
+                <div>
+                  <p class="font-bold text-text-light dark:text-text-dark">
+                    John Adebayo
+                  </p>
+                  <p class="text-sm text-slate-500 dark:text-slate-400">
+                    Developer
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6"
+            >
+              <p class="text-slate-600 dark:text-slate-400 mb-4">
+                "Finally, a VTU platform that just works! Paying my bills and
+                buying data is now a breeze. Highly recommended."
+              </p>
+              <div class="flex items-center gap-3">
+                <img
+                  alt="Profile picture of Funke Ojo"
+                  class="w-10 h-10 rounded-full"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsXpZ6RlrP0VnIDMpqBrwRVPLw1bxuZCsEwFeM6KDivszLoj-yDE1q0ZkSo-wu5WEX_Kfe9z-KmWymQZPUhbW54gxpbpvqcxDw2h0e34FHS3k9pjSAdlPgeqbhGmqAyB0w21fUMS0esH4BbEczvA9thH51tbkgZb8asPPUNP8Q_yW8c0Y-ri0_SmENg79Yl-dq8DeucpA52P3NIb0NDIylSpoPq-zhsCNCfWOBjLGbqBbeC7hDWij8xBkk0b1sn9YmN09xCtxrIzJp"
+                />
+                <div>
+                  <p class="font-bold text-text-light dark:text-text-dark">
+                    Funke Ojo
+                  </p>
+                  <p class="text-sm text-slate-500 dark:text-slate-400">
+                    Small Business Owner
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Pricing Section -->
+        <section class="px-4 py-10">
+          <div class="text-center mb-8">
+            <h2 class="text-3xl font-bold text-text-light dark:text-text-dark">
+              Choose Your Plan
+            </h2>
+            <p class="text-slate-600 dark:text-slate-400 mt-2">
+              Affordable pricing for everyone.
+            </p>
+          </div>
+          <div class="space-y-4">
+            <div
+              class="rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6"
+            >
+              <h3 class="text-lg font-bold text-text-light dark:text-text-dark">
+                Basic
+              </h3>
+              <p
+                class="text-3xl font-extrabold my-2 text-text-light dark:text-text-dark"
+              >
+                ₦0<span
+                  class="text-base font-normal text-slate-500 dark:text-slate-400"
+                  >/month</span
+                >
+              </p>
+              <ul class="space-y-2 text-slate-600 dark:text-slate-400 mb-6">
+                <li class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-green-500"
+                    >check_circle</span
+                  >Standard transaction fees
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-green-500"
+                    >check_circle</span
+                  >Access to all services
+                </li>
+              </ul>
+              <button
+                class="w-full rounded-lg bg-primary/20 dark:bg-primary/30 px-5 py-3 font-bold text-primary"
+              >
+                Get Started
+              </button>
+            </div>
+            <div
+              class="rounded-xl border-2 border-primary bg-card-light dark:bg-card-dark p-6 relative"
+            >
+              <div
+                class="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-primary px-3 py-1 text-xs font-bold text-white"
+              >
+                RECOMMENDED
+              </div>
+              <h3 class="text-lg font-bold text-primary">Standard</h3>
+              <p
+                class="text-3xl font-extrabold my-2 text-text-light dark:text-text-dark"
+              >
+                ₦1,000<span
+                  class="text-base font-normal text-slate-500 dark:text-slate-400"
+                  >/month</span
+                >
+              </p>
+              <ul class="space-y-2 text-slate-600 dark:text-slate-400 mb-6">
+                <li class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-green-500"
+                    >check_circle</span
+                  >Discounted transaction fees
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-green-500"
+                    >check_circle</span
+                  >API Access
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-green-500"
+                    >check_circle</span
+                  >Priority support
+                </li>
+              </ul>
+              <button
+                class="w-full rounded-lg bg-primary px-5 py-3 font-bold text-white"
+              >
+                Choose Standard
+              </button>
+            </div>
+            <div
+              class="rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6"
+            >
+              <h3 class="text-lg font-bold text-text-light dark:text-text-dark">
+                Premium
+              </h3>
+              <p
+                class="text-3xl font-extrabold my-2 text-text-light dark:text-text-dark"
+              >
+                ₦5,000<span
+                  class="text-base font-normal text-slate-500 dark:text-slate-400"
+                  >/month</span
+                >
+              </p>
+              <ul class="space-y-2 text-slate-600 dark:text-slate-400 mb-6">
+                <li class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-green-500"
+                    >check_circle</span
+                  >Lowest transaction fees
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-green-500"
+                    >check_circle</span
+                  >All Standard features
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-green-500"
+                    >check_circle</span
+                  >Dedicated account manager
+                </li>
+              </ul>
+              <button
+                class="w-full rounded-lg bg-primary/20 dark:bg-primary/30 px-5 py-3 font-bold text-primary"
+              >
+                Choose Premium
+              </button>
+            </div>
+          </div>
+        </section>
+        <!-- Footer -->
+        <footer
+          class="bg-card-light dark:bg-card-dark mt-10 p-8 border-t border-border-light dark:border-border-dark"
+        >
+          <div class="flex flex-col items-center text-center">
+            <div class="flex items-center gap-2 mb-4">
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >currency_bitcoin</span
+              >
+              <h2 class="text-text-light dark:text-text-dark text-lg font-bold">
+                DCLVTU
+              </h2>
+            </div>
+            <p class="text-slate-500 dark:text-slate-400 mb-4 max-w-sm">
+              Your one-stop platform for airtime, data, bill payments, and more.
+            </p>
+            <div class="flex gap-6 mb-6">
+              <a
+                class="text-slate-500 dark:text-slate-400 hover:text-primary"
+                href="#"
+                >Facebook</a
+              >
+              <a
+                class="text-slate-500 dark:text-slate-400 hover:text-primary"
+                href="#"
+                >Twitter</a
+              >
+              <a
+                class="text-slate-500 dark:text-slate-400 hover:text-primary"
+                href="#"
+                >Instagram</a
+              >
+            </div>
+            <p class="text-xs text-slate-400 dark:text-slate-500">
+              © 2024 DCLVTU. All Rights Reserved.
+            </p>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>

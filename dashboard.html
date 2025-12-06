@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>DCLVTU Dashboard</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: '#13b6ec',
+              'background-light': '#f6f8f8',
+              'background-dark': '#101d22',
+              'fintech-blue': '#0052D4',
+              'teal-aqua': '#43C6AC',
+              'dark-navy': '#1D2B48',
+              'medium-gray': '#8A94A6',
+              'light-gray': '#F7F9FC',
+            },
+            fontFamily: {
+              display: ['Inter', 'sans-serif'],
+            },
+            borderRadius: {
+              DEFAULT: '0.5rem',
+              lg: '1rem',
+              xl: '1.5rem',
+              full: '9999px',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        font-size: 24px;
+      }
+      .material-symbols-outlined.fill {
+        font-variation-settings: 'FILL' 1;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="font-display bg-background-light dark:bg-dark-navy">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden bg-light-gray dark:bg-background-dark"
+    >
+      <div class="flex-1 p-4 pb-20">
+        <header class="flex items-center justify-between py-4 mb-4">
+          <button class="text-dark-navy dark:text-gray-200">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+          <div class="flex flex-col items-center">
+            <h1 class="text-xl font-bold text-dark-navy dark:text-gray-200">
+              DCLVTU
+            </h1>
+            <p class="text-sm text-medium-gray">Welcome back, Amos!</p>
+          </div>
+          <button class="relative text-dark-navy dark:text-gray-200">
+            <span class="material-symbols-outlined">notifications</span>
+            <span
+              class="absolute top-0 right-0 block h-2 w-2 rounded-full bg-red-500 ring-2 ring-light-gray dark:ring-background-dark"
+            ></span>
+          </button>
+        </header>
+        <section class="grid grid-cols-2 gap-4">
+          <div
+            class="col-span-2 rounded-xl bg-gradient-to-br from-fintech-blue to-teal-aqua p-5 text-white shadow-lg"
+          >
+            <div class="flex items-center space-x-2">
+              <span class="material-symbols-outlined fill text-xl"
+                >account_balance_wallet</span
+              >
+              <span class="text-sm font-medium opacity-80">Wallet Balance</span>
+            </div>
+            <div class="mt-2 mb-4">
+              <p class="text-4xl font-bold tracking-tighter">₦150,230.50</p>
+            </div>
+            <div class="flex items-center justify-between text-sm">
+              <span>Last updated: 1 min ago</span>
+              <button
+                class="flex items-center space-x-1 rounded-full bg-white/20 py-1 px-3 backdrop-blur-sm"
+              >
+                <span>Details</span>
+                <span class="material-symbols-outlined text-base"
+                  >arrow_forward_ios</span
+                >
+              </button>
+            </div>
+          </div>
+          <div class="rounded-xl bg-white dark:bg-dark-navy p-4 shadow-sm">
+            <div
+              class="flex h-10 w-10 items-center justify-center rounded-full bg-teal-aqua/10 text-teal-aqua"
+            >
+              <span class="material-symbols-outlined fill">receipt_long</span>
+            </div>
+            <p class="mt-3 text-sm font-medium text-medium-gray">
+              Total Transactions
+            </p>
+            <p class="text-2xl font-bold text-dark-navy dark:text-white">
+              1,204
+            </p>
+          </div>
+          <div class="rounded-xl bg-white dark:bg-dark-navy p-4 shadow-sm">
+            <div
+              class="flex h-10 w-10 items-center justify-center rounded-full bg-fintech-blue/10 text-fintech-blue"
+            >
+              <span class="material-symbols-outlined fill"
+                >workspace_premium</span
+              >
+            </div>
+            <p class="mt-3 text-sm font-medium text-medium-gray">
+              Active Package
+            </p>
+            <p class="text-2xl font-bold text-dark-navy dark:text-white">
+              Gold
+            </p>
+          </div>
+          <div
+            class="col-span-2 rounded-xl bg-white dark:bg-dark-navy p-4 shadow-sm"
+          >
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="text-sm font-medium text-medium-gray">
+                  Referral Count
+                </p>
+                <p class="text-2xl font-bold text-dark-navy dark:text-white">
+                  25 Users
+                </p>
+              </div>
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-full bg-orange-500/10 text-orange-500"
+              >
+                <span class="material-symbols-outlined fill">group_add</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="mt-8">
+          <h2 class="text-lg font-semibold text-dark-navy dark:text-gray-200">
+            Quick Actions
+          </h2>
+          <div class="mt-4 grid grid-cols-3 gap-4">
+            <a
+              class="flex flex-col items-center justify-center space-y-2 rounded-xl bg-white dark:bg-dark-navy p-4 text-center shadow-sm"
+              href="airtime.html"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-full bg-fintech-blue/10 text-fintech-blue"
+              >
+                <span class="material-symbols-outlined">phone_iphone</span>
+              </div>
+              <span
+                class="text-xs font-medium text-dark-navy dark:text-gray-300"
+                >Buy Airtime</span
+              >
+            </a>
+            <a
+              class="flex flex-col items-center justify-center space-y-2 rounded-xl bg-white dark:bg-dark-navy p-4 text-center shadow-sm"
+              href="data.html"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-full bg-teal-aqua/10 text-teal-aqua"
+              >
+                <span class="material-symbols-outlined">wifi</span>
+              </div>
+              <span
+                class="text-xs font-medium text-dark-navy dark:text-gray-300"
+                >Buy Data</span
+              >
+            </a>
+            <a
+              class="flex flex-col items-center justify-center space-y-2 rounded-xl bg-white dark:bg-dark-navy p-4 text-center shadow-sm"
+              href="tvsub.html"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-full bg-purple-500/10 text-purple-500"
+              >
+                <span class="material-symbols-outlined">tv_gen</span>
+              </div>
+              <span
+                class="text-xs font-medium text-dark-navy dark:text-gray-300"
+                >Pay Bills</span
+              >
+            </a>
+            <a
+              class="flex flex-col items-center justify-center space-y-2 rounded-xl bg-white dark:bg-dark-navy p-4 text-center shadow-sm"
+              href="#"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-full bg-green-500/10 text-green-500"
+              >
+                <span class="material-symbols-outlined">add_card</span>
+              </div>
+              <span
+                class="text-xs font-medium text-dark-navy dark:text-gray-300"
+                >Fund Wallet</span
+              >
+            </a>
+            <a
+              class="flex flex-col items-center justify-center space-y-2 rounded-xl bg-white dark:bg-dark-navy p-4 text-center shadow-sm"
+              href="apinf.html"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-full bg-red-500/10 text-red-500"
+              >
+                <span class="material-symbols-outlined">code</span>
+              </div>
+              <span
+                class="text-xs font-medium text-dark-navy dark:text-gray-300"
+                >API Docs</span
+              >
+            </a>
+            <a
+              class="flex flex-col items-center justify-center space-y-2 rounded-xl bg-white dark:bg-dark-navy p-4 text-center shadow-sm"
+              href="all.html"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-full bg-yellow-500/10 text-yellow-500"
+              >
+                <span class="material-symbols-outlined">apps</span>
+              </div>
+              <span
+                class="text-xs font-medium text-dark-navy dark:text-gray-300"
+                >All Services</span
+              >
+            </a>
+          </div>
+        </section>
+        <section class="mt-8">
+          <div class="flex items-center justify-between">
+            <h2 class="text-lg font-semibold text-dark-navy dark:text-gray-200">
+              Recent Transactions
+            </h2>
+            <a class="text-sm font-medium text-fintech-blue" href="#"
+              >View All</a
+            >
+          </div>
+          <div class="mt-4 space-y-3">
+            <div
+              class="flex items-center justify-between rounded-xl bg-white dark:bg-dark-navy p-3 shadow-sm"
+            >
+              <div class="flex items-center space-x-3">
+                <div
+                  class="flex h-10 w-10 items-center justify-center rounded-full bg-teal-aqua/10 text-teal-aqua"
+                >
+                  <span class="material-symbols-outlined">phone_iphone</span>
+                </div>
+                <div>
+                  <p class="font-semibold text-dark-navy dark:text-white">
+                    MTN Airtime
+                  </p>
+                  <p class="text-sm text-medium-gray">Today, 10:45 AM</p>
+                </div>
+              </div>
+              <p class="font-semibold text-red-500">- ₦500.00</p>
+            </div>
+            <div
+              class="flex items-center justify-between rounded-xl bg-white dark:bg-dark-navy p-3 shadow-sm"
+            >
+              <div class="flex items-center space-x-3">
+                <div
+                  class="flex h-10 w-10 items-center justify-center rounded-full bg-green-500/10 text-green-500"
+                >
+                  <span class="material-symbols-outlined">add_card</span>
+                </div>
+                <div>
+                  <p class="font-semibold text-dark-navy dark:text-white">
+                    Wallet Funding
+                  </p>
+                  <p class="text-sm text-medium-gray">Yesterday, 02:15 PM</p>
+                </div>
+              </div>
+              <p class="font-semibold text-green-500">+ ₦10,000.00</p>
+            </div>
+            <div
+              class="flex items-center justify-between rounded-xl bg-white dark:bg-dark-navy p-3 shadow-sm"
+            >
+              <div class="flex items-center space-x-3">
+                <div
+                  class="flex h-10 w-10 items-center justify-center rounded-full bg-purple-500/10 text-purple-500"
+                >
+                  <span class="material-symbols-outlined">wifi</span>
+                </div>
+                <div>
+                  <p class="font-semibold text-dark-navy dark:text-white">
+                    Airtel Data
+                  </p>
+                  <p class="text-sm text-medium-gray">12/05/2024</p>
+                </div>
+              </div>
+              <p class="font-semibold text-red-500">- ₦1,500.00</p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <nav
+        class="fixed bottom-0 left-0 right-0 border-t border-gray-200 bg-white/80 p-2 backdrop-blur-sm dark:border-gray-700 dark:bg-background-dark/80"
+      >
+        <div class="mx-auto grid max-w-sm grid-cols-4">
+          <a
+            class="flex flex-col items-center justify-center rounded-lg py-2 text-fintech-blue"
+            href="#"
+          >
+            <span class="material-symbols-outlined fill">home</span>
+            <span class="text-xs font-medium">Home</span>
+          </a>
+          <a
+            class="flex flex-col items-center justify-center rounded-lg py-2 text-medium-gray"
+            href="#"
+          >
+            <span class="material-symbols-outlined">history</span>
+            <span class="text-xs font-medium">History</span>
+          </a>
+          <a
+            class="flex flex-col items-center justify-center rounded-lg py-2 text-medium-gray"
+            href="referral.html"
+          >
+            <span class="material-symbols-outlined"
+              >account_balance_wallet</span
+            >
+            <span class="text-xs font-medium">Referral</span>
+          </a>
+          <a
+            class="flex flex-col items-center justify-center rounded-lg py-2 text-medium-gray"
+            href="profile.html"
+          >
+            <span class="material-symbols-outlined">person</span>
+            <span class="text-xs font-medium">Profile</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </body>
+</html>

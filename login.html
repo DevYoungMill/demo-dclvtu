@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>DCLVTU Mobile Login Screen</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: '#13b6ec',
+              'background-light': '#f6f8f8',
+              'background-dark': '#101d22',
+              'fintech-blue': '#0052D4',
+              'teal-aqua': '#43C6AC',
+              'dark-navy': '#1D2B48',
+              'medium-gray': '#8A94A6',
+              'light-gray': '#F7F9FC',
+            },
+            fontFamily: {
+              display: ['Inter', 'sans-serif'],
+            },
+            borderRadius: {
+              DEFAULT: '0.5rem',
+              lg: '1rem',
+              xl: '1.5rem',
+              full: '9999px',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        font-size: 24px;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="font-display bg-background-light dark:bg-background-dark">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col items-center justify-center overflow-x-hidden bg-gradient-to-br from-[#E0F7FA] to-[#E8EAF6] dark:from-background-dark dark:to-[#121a2d] p-4"
+    >
+      <div class="w-full max-w-sm mx-auto">
+        <!-- Logo -->
+        <div class="flex justify-center mb-6">
+          <h1
+            class="text-dark-navy dark:text-gray-200 tracking-light text-[32px] font-bold leading-tight"
+          >
+            DCLVTU
+          </h1>
+        </div>
+        <!-- Login Card -->
+        <div
+          class="bg-white/70 dark:bg-background-dark/50 backdrop-blur-sm shadow-lg rounded-xl p-6 md:p-8"
+        >
+          <!-- Header Text -->
+          <div class="text-center mb-8">
+            <h1
+              class="text-dark-navy dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]"
+            >
+              Welcome Back
+            </h1>
+            <p
+              class="text-medium-gray dark:text-gray-400 text-base font-normal leading-normal pt-1"
+            >
+              Log in to your account to continue
+            </p>
+          </div>
+          <!-- Form -->
+          <form class="space-y-5">
+            <!-- Email Field -->
+            <div class="flex flex-col">
+              <label
+                class="text-dark-navy dark:text-gray-300 text-base font-medium leading-normal pb-2"
+                for="email"
+                >Email Address</label
+              >
+              <div class="relative">
+                <span
+                  class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-medium-gray"
+                  >mail</span
+                >
+                <input
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-dark-navy dark:text-white focus:outline-0 focus:ring-2 focus:ring-fintech-blue/50 border border-gray-200 dark:border-gray-700 bg-light-gray dark:bg-background-dark h-14 placeholder:text-medium-gray p-[15px] pl-12 text-base font-normal leading-normal"
+                  id="email"
+                  placeholder="Enter your email"
+                  type="email"
+                  value=""
+                />
+              </div>
+            </div>
+            <!-- Password Field -->
+            <div class="flex flex-col">
+              <label
+                class="text-dark-navy dark:text-gray-300 text-base font-medium leading-normal pb-2"
+                for="password"
+                >Password</label
+              >
+              <div class="relative">
+                <span
+                  class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-medium-gray"
+                  >lock</span
+                >
+                <input
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-dark-navy dark:text-white focus:outline-0 focus:ring-2 focus:ring-fintech-blue/50 border border-gray-200 dark:border-gray-700 bg-light-gray dark:bg-background-dark h-14 placeholder:text-medium-gray p-[15px] pl-12 pr-12 text-base font-normal leading-normal"
+                  id="password"
+                  placeholder="Enter your password"
+                  type="password"
+                  value=""
+                />
+                <button
+                  class="absolute right-4 top-1/2 -translate-y-1/2 text-medium-gray"
+                  data-icon="Eye"
+                  type="button"
+                >
+                  <span class="material-symbols-outlined">visibility</span>
+                </button>
+              </div>
+            </div>
+            <!-- Remember Me & Forgot Password -->
+            <div class="flex items-center justify-between">
+              <div class="flex items-center">
+                <input
+                  class="h-4 w-4 rounded border-gray-300 text-fintech-blue focus:ring-fintech-blue"
+                  id="remember-me"
+                  name="remember-me"
+                  type="checkbox"
+                />
+                <label
+                  class="ml-2 block text-sm text-medium-gray dark:text-gray-400"
+                  for="remember-me"
+                  >Remember Me</label
+                >
+              </div>
+              <a
+                class="text-sm font-medium text-fintech-blue hover:text-fintech-blue/80"
+                href="#"
+                >Forgot Password?</a
+              >
+            </div>
+            <!-- Login Button -->
+            <a href="dashboard.html">
+              <div
+                class="w-full mt-4 bg-fintech-blue text-white font-bold py-4 px-4 rounded-lg hover:bg-fintech-blue/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-fintech-blue transition-colors duration-300 shadow-md text-center"
+              >
+                Login
+              </div>
+            </a>
+            <!-- Biometric Login Option -->
+            <div class="flex items-center justify-center space-x-2 pt-2">
+              <p class="text-sm text-medium-gray dark:text-gray-400">
+                or login with
+              </p>
+              <button class="text-dark-navy dark:text-gray-300" type="button">
+                <span class="material-symbols-outlined text-3xl">face</span>
+              </button>
+            </div>
+          </form>
+        </div>
+        <!-- Sign Up Link -->
+        <div class="mt-8 text-center">
+          <p class="text-sm text-medium-gray dark:text-gray-400">
+            Don't have an account?
+            <a
+              class="font-semibold text-fintech-blue hover:text-fintech-blue/80"
+              href="#"
+              >Sign Up</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
